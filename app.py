@@ -11,8 +11,6 @@ from tensorflow import keras
 
 from src.gender_detection import MODEL_PATH, predict_image
 
-import utils.transport
-import utils.session
 PREVIEW_SIZE = (220, 220)
 
 
